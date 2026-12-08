@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "main",
+  "description": "Read-only runtime check from the local desktop window",
+  "windows": ["main"],
+  "permissions": ["allow-desktop-status"]
+}

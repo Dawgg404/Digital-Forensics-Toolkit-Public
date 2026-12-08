@@ -1,0 +1,22 @@
+{
+  "title": "Digital Forensics Toolkit",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Rawat, Akash",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0003-8903-3043"
+    }
+  ],
+  "description": "Windows x64 research prototype for an offline digital-forensics workstation. Version 0.1.0 demonstrates evidence provenance, timestamp uncertainty, filtering, and forensic workflows with synthetic data. Its live native operation checks bundled SQLite. This deposit contains source code and documentation. Apache-2.0 applies to the cleared first-party software. Application artwork provenance and scope are recorded in NOTICE and docs/ICON-PROVENANCE.md.",
+  "keywords": [
+    "digital forensics",
+    "evidence provenance",
+    "research software",
+    "synthetic fixtures",
+    "reproducibility"
+  ],
+  "license": "apache-2.0",
+  "language": "eng"
+}

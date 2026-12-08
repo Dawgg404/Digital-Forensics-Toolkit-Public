@@ -1,0 +1,15 @@
+Digital Forensics Toolkit
+Copyright 2026 Akash Rawat
+
+The Apache License 2.0 applies to the cleared first-party software in this
+distribution. The software refers to third-party dependencies and datasets
+that retain their own terms. See DEPENDENCIES.md for the dependency register.
+
+The Shield and Moon SVG paths in frontend/src/components/Icons.tsx match
+Feather Icons by Cole Bemis. Those portions retain their MIT terms. See
+licenses/Feather-MIT.txt for the upstream copyright and permission notice.
+
+The AI-generated application icon was supplied by Akash Rawat for inclusion
+with this release. The software license does not declare separate terms for
+standalone use of the artwork. See docs/ICON-PROVENANCE.md for its source,
+publication copy, and generated variants.

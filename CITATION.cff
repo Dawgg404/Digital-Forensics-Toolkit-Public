@@ -1,0 +1,21 @@
+cff-version: "1.2.0"
+message: "Please cite the version of Digital Forensics Toolkit that you used."
+title: "Digital Forensics Toolkit"
+type: software
+version: "0.1.0"
+license: Apache-2.0
+authors:
+  - given-names: Akash
+    family-names: Rawat
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0003-8903-3043"
+abstract: >-
+  Windows x64 research prototype for an offline digital-forensics workstation. Version 0.1.0
+  demonstrates evidence provenance, timestamp uncertainty, filtering, and forensic workflow
+  states with synthetic data. Its live native operation checks the bundled SQLite runtime.
+keywords:
+  - digital forensics
+  - evidence provenance
+  - research software
+  - synthetic fixtures
+  - reproducibility
